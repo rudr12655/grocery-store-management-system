@@ -20,3 +20,25 @@ The project focuses on managing grocery products, inventory, and store operation
 - **Frontend:** HTML, CSS, JavaScript
 
 ## Project Structure
+Grocery-Store-Management-System
+│
+├── backend/
+│   ├── server.py
+│   ├── sql_connection.py
+│   ├── products_dao.py
+│   ├── orders_dao.py
+│   └── uom_dao.py
+│
+├── requirements.txt
+│
+└── README.md
+
+
+## Tech Stack
+
+- Python
+- FastAPI
+- MySQL
+- SQL
+- Database Connectivity
+- REST APIs
